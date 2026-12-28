@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "655050031522",
+    "project_id": "digital-wellness-242e3",
+    "storage_bucket": "digital-wellness-242e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655050031522:android:20a19c9b9ad45f0654f2fb",
+        "android_client_info": {
+          "package_name": "com.example.mad_sem_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfXyLfVvIoHNiy7k6fZVsYQzMSjsEQr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
